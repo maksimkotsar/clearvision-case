@@ -124,8 +124,8 @@ a.media.teaser{display:block}
 @media (max-width:860px){.decisions{grid-template-columns:1fr}.dec.wide{grid-template-columns:1fr}}
 
 /* design */
-.legend{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:8px}
-.legend div{display:flex;gap:10px;align-items:baseline;font-size:15.5px;max-width:360px}
+.legend{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;align-items:baseline;margin-top:16px}
+.legend div{display:contents;font-size:15.5px;line-height:1.45}
 .tag{display:inline-flex;align-items:center;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;border-radius:999px;padding:6px 12px;white-space:nowrap;line-height:1}
 .t-trust{background:var(--forest);color:#F4FAF8}
 .t-want{background:var(--olive);color:#F4FAF8}
